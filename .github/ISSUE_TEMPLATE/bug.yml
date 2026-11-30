@@ -1,0 +1,56 @@
+name: Bug report
+description: Something in Kansei doesn't work as it should.
+labels: ["bug", "needs-triage"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you saw, and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open …
+        2. Click …
+        3. See …
+    validations:
+      required: true
+  - type: dropdown
+    id: app
+    attributes:
+      label: Where
+      options:
+        - Kansei for Mac
+        - Kansei Remote (iPhone)
+        - Kansei Remote (iPad)
+        - Kansei in a browser
+        - Website (usekansei.com)
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Kansei version
+      description: Kansei → About Kansei, or Settings → Updates.
+      placeholder: 0.5.0
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: macOS / iOS version
+      placeholder: macOS 26.1
+  - type: input
+    id: agents
+    attributes:
+      label: Agents involved (if any)
+      placeholder: Claude Code, Codex, an API model…
+  - type: textarea
+    id: logs
+    attributes:
+      label: Screenshots or log lines
+      description: Optional. Remove keys, tokens and personal details first.
